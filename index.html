@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Blogs - Latest Trends in Artificial Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🤖</span>
+                <span class="logo-text">AI Blogs</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#blogs" class="nav-link" data-section="blogs">Blogs</a>
+                <a href="#featured" class="nav-link" data-section="featured">Featured</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="stars"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="word">Explore</span>
+                <span class="word">the Future of</span>
+                <span class="word highlight">Artificial Intelligence</span>
+            </h1>
+            <p class="hero-subtitle">Stay updated with cutting-edge AI technologies and innovations</p>
+            <button class="cta-button" onclick="scrollToSection('blogs')">
+                <span class="button-text">Explore Blogs</span>
+                <span class="button-arrow">→</span>
+            </button>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card">
+                <span>🚀 AI Evolution</span>
+            </div>
+            <div class="floating-card delay-1">
+                <span>💡 Innovation</span>
+            </div>
+            <div class="floating-card delay-2">
+                <span>⚡ Speed</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section id="featured" class="featured">
+        <h2 class="section-title">Featured Articles</h2>
+        <div class="featured-blogs">
+            <article class="blog-card featured-card" onclick="viewBlog('agentic-ai')">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1677442d019cecf4d4a6f6f6c8b7c9d4?w=600&h=400&fit=crop" alt="Agentic AI">
+                    <div class="card-badge">Featured</div>
+                </div>
+                <div class="card-content">
+                    <h3>The Rise of Agentic AI</h3>
+                    <p>Discover how autonomous AI agents are revolutionizing task automation and decision-making in enterprises.</p>
+                    <div class="card-meta">
+                        <span class="read-time">8 min read</span>
+                        <span class="date">Aug 18, 2026</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="blog-card featured-card" onclick="viewBlog('mcp-servers')">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="MCP Servers">
+                    <div class="card-badge">Trending</div>
+                </div>
+                <div class="card-content">
+                    <h3>Understanding MCP Servers</h3>
+                    <p>Explore the Model Context Protocol and how it's enabling seamless AI integrations across platforms.</p>
+                    <div class="card-meta">
+                        <span class="read-time">10 min read</span>
+                        <span class="date">Aug 17, 2026</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Blogs Grid Section -->
+    <section id="blogs" class="blogs">
+        <h2 class="section-title">Latest AI Topics</h2>
+        <div class="blogs-grid">
+            <!-- Blog 1: Agentic AI -->
+            <article class="blog-card" onclick="viewBlog('agentic-ai')">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1677442d019cecf4d4a6f6f6c8b7c9d4?w=500&h=350&fit=crop" alt="Agentic AI">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">AI Development</div>
+                    <h3>The Rise of Agentic AI</h3>
+                    <p>Autonomous AI agents are transforming how businesses automate complex workflows. Learn about the latest advancements in agent frameworks and their real-world applications.</p>
+                    <div class="card-meta">
+                        <span class="read-time">8 min</span>
+                        <span class="author">By AI Expert</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">AI Agents</span>
+                        <span class="tag">Automation</span>
+                        <span class="tag">Future</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog 2: MCP Servers -->
+            <article class="blog-card" onclick="viewBlog('mcp-servers')">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=350&fit=crop" alt="MCP Servers">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Infrastructure</div>
+                    <h3>MCP Servers: The New Standard</h3>
+                    <p>Model Context Protocol (MCP) servers are becoming the backbone of AI integrations. Discover how they enable seamless communication between AI models and applications.</p>
+                    <div class="card-meta">
+                        <span class="read-time">10 min</span>
+                        <span class="author">By Tech Innovator</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">MCP</span>
+                        <span class="tag">Servers</span>
+                        <span class="tag">Integration</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog 3: LangGraph -->
+            <article class="blog-card" onclick="viewBlog('langgraph')">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=350&fit=crop" alt="LangGraph">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Framework</div>
+                    <h3>Building with LangGraph</h3>
+                    <p>LangGraph revolutionizes how developers build complex AI applications using graph-based computation. Explore workflows, state management, and advanced patterns.</p>
+                    <div class="card-meta">
+                        <span class="read-time">12 min</span>
+                        <span class="author">By Developer</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">LangGraph</span>
+                        <span class="tag">Workflows</span>
+                        <span class="tag">Programming</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog 4: LangChain -->
+            <article class="blog-card" onclick="viewBlog('langchain')">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1555949519-2f4fcf90b37f?w=500&h=350&fit=crop" alt="LangChain">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Framework</div>
+                    <h3>Mastering LangChain</h3>
+                    <p>LangChain is the ultimate framework for building LLM applications. From prompt engineering to memory management, learn everything about building production-ready AI apps.</p>
+                    <div class="card-meta">
+                        <span class="read-time">14 min</span>
+                        <span class="author">By LangChain Expert</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">LangChain</span>
+                        <span class="tag">LLM</span>
+                        <span class="tag">Best Practices</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog 5: Advanced AI -->
+            <article class="blog-card" onclick="viewBlog('advanced-ai')">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1677442d019cecf4d4a6f-000000?w=500&h=350&fit=crop" alt="Advanced AI">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Research</div>
+                    <h3>Advanced AI Techniques</h3>
+                    <p>Explore cutting-edge AI techniques including fine-tuning, prompt engineering, and retrieval-augmented generation (RAG) for enhanced model performance.</p>
+                    <div class="card-meta">
+                        <span class="read-time">11 min</span>
+                        <span class="author">By Research Lead</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Fine-tuning</span>
+                        <span class="tag">RAG</span>
+                        <span class="tag">Advanced</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog 6: AI Deployment -->
+            <article class="blog-card" onclick="viewBlog('deployment')">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=350&fit=crop" alt="AI Deployment">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">DevOps</div>
+                    <h3>Deploying AI Models</h3>
+                    <p>Learn best practices for deploying AI models in production environments, including scalability, monitoring, and optimization strategies for real-world applications.</p>
+                    <div class="card-meta">
+                        <span class="read-time">13 min</span>
+                        <span class="author">By DevOps Engineer</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Deployment</span>
+                        <span class="tag">Production</span>
+                        <span class="tag">Scaling</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Blog Detail Modal -->
+    <div id="blog-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeBlog()">&times;</span>
+            <div class="modal-header">
+                <img id="modal-image" src="" alt="Blog Image">
+            </div>
+            <div class="modal-body">
+                <h2 id="modal-title"></h2>
+                <div class="modal-meta">
+                    <span id="modal-author"></span>
+                    <span id="modal-date"></span>
+                    <span id="modal-read-time"></span>
+                </div>
+                <div id="modal-content" class="modal-text"></div>
+                <button class="back-btn" onclick="closeBlog()">← Back to Blogs</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-item">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Articles Published</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Active Readers</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">100+</div>
+            <div class="stat-label">Expert Writers</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">Updates</div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <h2>Stay Updated with AI News</h2>
+        <p>Get the latest AI trends and updates delivered to your inbox weekly</p>
+        <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="subscribe-btn">Subscribe Now</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Get In Touch</h2>
+        <form class="contact-form" onsubmit="submitContact(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About AI Blogs</h4>
+                <p>Your ultimate destination for latest AI trends, tutorials, and insights.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#blogs">Blogs</a></li>
+                    <li><a href="#featured">Featured</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI Blogs. All rights reserved. | Powered by innovation</p>
+        </div>
+    </footer>
+
+    <script>
+        // Blog Data
+        const blogData = {
+            'agentic-ai': {
+                title: 'The Rise of Agentic AI',
+                author: 'By Sarah Chen',
+                date: 'Aug 18, 2026',
+                readTime: '8 min read',
+                image: 'https://images.unsplash.com/photo-1677442d019cecf4d4a6f6f6c8b7c9d4?w=800&h=500&fit=crop',
+                content: `<h3>Introduction</h3>
+                <p>Agentic AI represents a paradigm shift in artificial intelligence, moving beyond simple task execution to autonomous decision-making. These intelligent agents can perceive their environment, plan actions, and execute strategies to achieve specific goals.</p>
+                
+                <h3>Key Features of Agentic AI</h3>
+                <p><strong>Autonomy:</strong> Agents operate independently with minimal human intervention, making decisions based on learned patterns and real-time data.</p>
+                <p><strong>Adaptability:</strong> They learn from experiences and adjust their strategies accordingly.</p>
+                <p><strong>Collaboration:</strong> Multiple agents can work together to solve complex problems.</p>
+                
+                <h3>Real-World Applications</h3>
+                <ul style="margin-left: 20px;">
+                    <li>Customer Service Automation</li>
+                    <li>Supply Chain Optimization</li>
+                    <li>Financial Trading Systems</li>
+                    <li>Autonomous Vehicles</li>
+                    <li>Medical Diagnosis</li>
+                </ul>
+                
+                <h3>Challenges and Future</h3>
+                <p>While agentic AI is promising, challenges include ensuring alignment with human values, managing computational resources, and establishing robust safety mechanisms. The future looks bright with continuous innovations in this space.</p>`
+            },
+            'mcp-servers': {
+                title: 'MCP Servers: The New Standard',
+                author: 'By David Martinez',
+                date: 'Aug 17, 2026',
+                readTime: '10 min read',
+                image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop',
+                content: `<h3>What is MCP?</h3>
+                <p>The Model Context Protocol (MCP) is an emerging standard for how AI systems communicate and share context. It enables seamless integration between different AI models and applications.</p>
+                
+                <h3>MCP Architecture</h3>
+                <p>MCP servers act as intermediaries that manage context flow between clients and models. They handle authentication, context caching, and protocol negotiation.</p>
+                
+                <h3>Benefits of MCP</h3>
+                <ul style="margin-left: 20px;">
+                    <li>Interoperability across platforms</li>
+                    <li>Efficient context management</li>
+                    <li>Standardized communication protocols</li>
+                    <li>Enhanced security and compliance</li>
+                    <li>Scalability and load balancing</li>
+                </ul>
+                
+                <h3>Implementation Guide</h3>
+                <p>Setting up an MCP server involves installing the required libraries, configuring endpoints, and establishing secure connections. Organizations are rapidly adopting this standard for enterprise AI deployments.</p>`
+            },
+            'langgraph': {
+                title: 'Building with LangGraph',
+                author: 'By Alex Kumar',
+                date: 'Aug 16, 2026',
+                readTime: '12 min read',
+                image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=500&fit=crop',
+                content: `<h3>Introduction to LangGraph</h3>
+                <p>LangGraph is a powerful framework for building complex AI applications using graph-based computation. It allows developers to create sophisticated workflows that involve multiple steps and decision points.</p>
+                
+                <h3>Core Concepts</h3>
+                <p><strong>Nodes:</strong> Individual processing units that perform specific tasks.</p>
+                <p><strong>Edges:</strong> Connections between nodes that define the flow of data and control.</p>
+                <p><strong>State:</strong> Shared data structure that flows through the graph.</p>
+                
+                <h3>Workflow Patterns</h3>
+                <ul style="margin-left: 20px;">
+                    <li>Sequential Processing</li>
+                    <li>Parallel Execution</li>
+                    <li>Conditional Routing</li>
+                    <li>Loop Handling</li>
+                    <li>Error Recovery</li>
+                </ul>
+                
+                <h3>Best Practices</h3>
+                <p>Design graphs with clear node responsibilities, implement proper error handling, use state management effectively, and monitor graph execution for performance optimization.</p>`
+            },
+            'langchain': {
+                title: 'Mastering LangChain',
+                author: 'By Emma Wilson',
+                date: 'Aug 15, 2026',
+                readTime: '14 min read',
+                image: 'https://images.unsplash.com/photo-1555949519-2f4fcf90b37f?w=800&h=500&fit=crop',
+                content: `<h3>Getting Started with LangChain</h3>
+                <p>LangChain is a comprehensive framework for developing applications powered by large language models. It provides abstractions and components for building complex AI systems.</p>
+                
+                <h3>Key Components</h3>
+                <p><strong>Chains:</strong> Sequence of operations connected together.</p>
+                <p><strong>Agents:</strong> Systems that make decisions and take actions based on observations.</p>
+                <p><strong>Memory:</strong> Mechanisms to retain context across interactions.</p>
+                <p><strong>Retrievers:</strong> Tools for fetching relevant information from databases.</p>
+                
+                <h3>Building RAG Applications</h3>
+                <p>Retrieval-Augmented Generation (RAG) combines the power of retrieval systems with LLMs. LangChain provides built-in support for building effective RAG pipelines.</p>
+                
+                <h3>Production Deployment</h3>
+                <p>Deploy LangChain applications with proper monitoring, error handling, rate limiting, and caching strategies for optimal performance in production environments.</p>`
+            },
+            'advanced-ai': {
+                title: 'Advanced AI Techniques',
+                author: 'By Dr. Michael Zhang',
+                date: 'Aug 14, 2026',
+                readTime: '11 min read',
+                image: 'https://images.unsplash.com/photo-1677442d019cecf4d4a6f-000000?w=800&h=500&fit=crop',
+                content: `<h3>Fine-tuning Large Models</h3>
+                <p>Fine-tuning involves training a pre-trained model on task-specific data. This approach leverages the knowledge from large models while adapting them for specific use cases.</p>
+                
+                <h3>Prompt Engineering</h3>
+                <p>The art of crafting effective prompts to elicit desired responses from language models. Techniques include chain-of-thought prompting, few-shot learning, and role-based prompting.</p>
+                
+                <h3>Retrieval-Augmented Generation</h3>
+                <p>RAG combines external knowledge retrieval with language generation, enabling models to access up-to-date information and provide more accurate responses.</p>
+                
+                <h3>Evaluation and Benchmarking</h3>
+                <ul style="margin-left: 20px;">
+                    <li>BLEU and ROUGE metrics</li>
+                    <li>Human evaluation frameworks</li>
+                    <li>Task-specific benchmarks</li>
+                    <li>Continuous improvement strategies</li>
+                </ul>`
+            },
+            'deployment': {
+                title: 'Deploying AI Models',
+                author: 'By Lisa Anderson',
+                date: 'Aug 13, 2026',
+                readTime: '13 min read',
+                image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop',
+                content: `<h3>Pre-Deployment Checklist</h3>
+                <p>Before deploying any AI model, ensure it has been thoroughly tested, validated, and optimized for performance. This includes load testing, security audits, and compliance verification.</p>
+                
+                <h3>Deployment Strategies</h3>
+                <p><strong>Blue-Green Deployment:</strong> Maintain two production environments for zero-downtime updates.</p>
+                <p><strong>Canary Releases:</strong> Gradually roll out new versions to detect issues early.</p>
+                <p><strong>A/B Testing:</strong> Compare model performance with users in real-time.</p>
+                
+                <h3>Monitoring and Maintenance</h3>
+                <ul style="margin-left: 20px;">
+                    <li>Real-time performance monitoring</li>
+                    <li>Model drift detection</li>
+                    <li>Automated alerting systems</li>
+                    <li>Regular model retraining</li>
+                    <li>Version control and rollback procedures</li>
+                </ul>
+                
+                <h3>Scaling Strategies</h3>
+                <p>Implement horizontal scaling with load balancers, use caching mechanisms, optimize API response times, and leverage cloud infrastructure for elastic scaling.</p>`
+            }
+        };
+
+        // Custom Cursor
+        const cursor = document.querySelector('.cursor');
+        const cursorFollower = document.querySelector('.cursor-follower');
+        let mouseX = 0;
+        let mouseY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            
+            cursor.style.left = mouseX + 'px';
+            cursor.style.top = mouseY + 'px';
+
+            setTimeout(() => {
+                cursorFollower.style.left = mouseX + 'px';
+                cursorFollower.style.top = mouseY + 'px';
+            }, 50);
+        });
+
+        // Hover effect on interactive elements
+        document.querySelectorAll('button, a, .blog-card').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.classList.add('active');
+                cursorFollower.classList.add('active');
+            });
+            el.addEventListener('mouseleave', () => {
+                cursor.classList.remove('active');
+                cursorFollower.classList.remove('active');
+            });
+        });
+
+        // Blog Modal Functions
+        function viewBlog(blogId) {
+            const blog = blogData[blogId];
+            if (blog) {
+                document.getElementById('modal-image').src = blog.image;
+                document.getElementById('modal-title').textContent = blog.title;
+                document.getElementById('modal-author').textContent = blog.author;
+                document.getElementById('modal-date').textContent = blog.date;
+                document.getElementById('modal-read-time').textContent = blog.readTime;
+                document.getElementById('modal-content').innerHTML = blog.content;
+                document.getElementById('blog-modal').style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeBlog() {
+            document.getElementById('blog-modal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Scroll to section
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Newsletter subscription
+        function subscribeNewsletter(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing! Check your email for confirmation.');
+            e.target.reset();
+        }
+
+        // Contact form submission
+        function submitContact(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            e.target.reset();
+        }
+
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            const modal = document.getElementById('blog-modal');
+            if (e.target === modal) {
+                closeBlog();
+            }
+        });
+
+        // Active nav link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
